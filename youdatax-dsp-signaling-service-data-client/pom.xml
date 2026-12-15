@@ -11,49 +11,49 @@
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-spi-auth</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    api(project(":spi:common:http-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-http</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>
 <!--    api(project(":spi:common:core-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-common</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>
 <!--    api(project(":spi:data-plane-selector:data-plane-selector-spi"))-->
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-spi-data-plane-selector</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    implementation(project(":core:common:lib:util-lib"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-util</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    implementation(project(":core:common:lib:transform-lib"))-->
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-lib-transform</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    implementation(project(":data-protocols:dsp:dsp-2025:dsp-spi-2025"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
-        <artifactId>youdatax-dsp-v2025-core-spi</artifactId>
-        <version>0.0.4.0</version>
+        <artifactId>youdatax-dsp-core-spi-v2025</artifactId>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    implementation(project(":extensions:data-plane:data-plane-signaling:data-plane-signaling-transform"))-->
       <dependency>
-        <groupId>org.youdatax.dataplane</groupId>
-        <artifactId>youdatax-data-plane-lib-signaling-transform</artifactId> 
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.datap</groupId>
+        <artifactId>youdatax-data-plane-lib-signaling-transform</artifactId>  
+        <version>0.1.5.0</version>
       </dependency>
 <!--    implementation(libs.opentelemetry.instrumentation.annotations)
 opentelemetry-instrumentation-annotations = { module = "io.opentelemetry.instrumentation:opentelemetry-instrumentation-annotations", version.ref = "opentelemetry" }-->
