@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.youdatax.dsp</groupId>
   <artifactId>youdatax-dsp-singnaling-service-authz-oauth2</artifactId>
-  <version>0.1.5-SNAPSHOT</version>
+  <version>0.1.5.0</version>
   <name>yospace-core-spi</name>
   <description>yospace-core-spi</description>
   
@@ -29,7 +29,7 @@
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
         <artifactId>youdatax-dsp-signaling-spi-authz</artifactId>  
-        <version>0.1.5-SNAPSHOT</version>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    implementation(project(":core:common:lib:keys-lib"))-->
       <dependency>
